@@ -13,11 +13,15 @@ Contracts and interfaces for Shipper CLI providers.
 ## Interfaces
 
 - `DeploymentProviderInterface` - Main provider interface
+- `DeploymentStatusProviderInterface` - Current deployment and resource state
+- `DeploymentLogsProviderInterface` - Recent provider or application logs
+- `DeploymentRollbackProviderInterface` - Restore a previous release
 - `AliasManagerInterface` - Domain alias management
 - `DeployScriptManagerInterface` - Deployment script management
 - `EnvironmentManagerInterface` - Environment variable management
 - `SslManagerInterface` - SSL certificate management
 - `ProviderCapabilitiesInterface` - Explicit supported, partial, and unsupported capabilities
+- `CapabilityManifest` - Validates the manifest returned by `capabilities()`
 - `ServerLifecycleProviderInterface` - Safe provider server resolution, creation, inspection, and deletion
 - `ShipperPluginInterface` - Plugin entry point
 
